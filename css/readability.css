@@ -1,0 +1,80 @@
+/* ============================================
+   次级文字可读性修复
+   主题默认用次级灰 #718096，压在固定背景图上会发虚
+   ============================================ */
+
+.index-btm,
+.index-btm a,
+.index-card .post-meta,
+.index-card .post-meta time,
+.index-card .post-meta i {
+  color: #2f3a48 !important;
+  opacity: 1 !important;
+}
+
+/* 友链卡片：链接名下方的简介 */
+.link-intro {
+  color: #2f3a48 !important;
+  opacity: 1 !important;
+}
+
+[data-user-color-scheme="dark"] .index-btm,
+[data-user-color-scheme="dark"] .index-btm a,
+[data-user-color-scheme="dark"] .index-card .post-meta,
+[data-user-color-scheme="dark"] .index-card .post-meta time,
+[data-user-color-scheme="dark"] .index-card .post-meta i,
+[data-user-color-scheme="dark"] .link-intro {
+  color: #c4c6c9 !important;
+}
+
+/* ---------- 页脚：整块已按需移除，不再占位 ---------- */
+footer {
+  display: none !important;
+}
+
+/* ---------- 浅色模式：目录毛玻璃底，质感与正文卡片一致 ---------- */
+[data-user-color-scheme="light"] #toc {
+  background: rgba(255, 255, 255, 0.55) !important;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  border: 0 !important;
+  border-radius: 0.5rem;
+  padding: 0.9rem 1rem;
+  box-shadow: 0 12px 15px 0 rgba(0, 0, 0, 0.24);
+}
+
+[data-user-color-scheme="light"] #toc .toc-header,
+[data-user-color-scheme="light"] #toc .toc-header i,
+[data-user-color-scheme="light"] #toc .tocbot-link,
+[data-user-color-scheme="light"] #toc .toc-list-item {
+  color: #111111 !important;
+  font-weight: 500;
+  text-shadow: none !important;
+}
+
+[data-user-color-scheme="light"] #toc .tocbot-active-link {
+  color: #111111 !important;
+  font-weight: 700;
+}
+
+/* ---------- 暗色模式：保留磨砂深色底，无边框 ---------- */
+[data-user-color-scheme="dark"] #toc {
+  background: rgba(0, 0, 0, 0.55) !important;
+  -webkit-backdrop-filter: blur(12px) saturate(150%);
+  backdrop-filter: blur(12px) saturate(150%);
+  border: 0 !important;
+  border-radius: 0.75rem;
+  padding: 0.9rem 1rem;
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.16);
+}
+
+[data-user-color-scheme="dark"] #toc .toc-header,
+[data-user-color-scheme="dark"] #toc .toc-header i,
+[data-user-color-scheme="dark"] #toc .tocbot-link,
+[data-user-color-scheme="dark"] #toc .toc-list-item {
+  color: #e2e6ec !important;
+}
+
+[data-user-color-scheme="dark"] #toc .tocbot-active-link {
+  color: #9db8e8 !important;
+}
