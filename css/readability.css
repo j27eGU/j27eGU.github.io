@@ -78,3 +78,38 @@ footer {
 [data-user-color-scheme="dark"] #toc .tocbot-active-link {
   color: #9db8e8 !important;
 }
+
+/* ---------- 浅色模式：文章版权块文字改黑 ---------- */
+[data-user-color-scheme="light"] .license-box {
+  color: #111111 !important;
+  background-color: rgba(255, 255, 255, 0.45) !important;
+}
+
+[data-user-color-scheme="light"] .license-box .license-title div:nth-child(2),
+[data-user-color-scheme="light"] .license-box .license-meta-item,
+[data-user-color-scheme="light"] .license-box .license-meta-item div:nth-child(1),
+[data-user-color-scheme="light"] .license-box .license-meta-item div,
+[data-user-color-scheme="light"] .license-box .license-meta-item a,
+[data-user-color-scheme="light"] .license-box a {
+  color: #111111 !important;
+  opacity: 1 !important;
+}
+
+[data-user-color-scheme="light"] .license-box i.iconfont {
+  color: #111111 !important;
+}
+
+[data-user-color-scheme="light"] .license-box .license-icon::after {
+  opacity: 0.07;
+}
+
+/* ---------- 浅色模式：回到顶部按钮 ---------- */
+[data-user-color-scheme="light"] #scroll-top-button {
+  background: rgba(255, 255, 255, 0.9) !important;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28) !important;
+}
+
+[data-user-color-scheme="light"] #scroll-top-button i {
+  color: #111111 !important;
+}
