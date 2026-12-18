@@ -103,13 +103,28 @@ footer {
   opacity: 0.07;
 }
 
-/* ---------- 浅色模式：回到顶部按钮 ---------- */
+/* ---------- 回到顶部按钮：毛玻璃（无描边） ---------- */
+#scroll-top-button {
+  border-radius: 0.5rem;
+  border: 0 !important;
+  -webkit-backdrop-filter: blur(12px) saturate(150%);
+  backdrop-filter: blur(12px) saturate(150%);
+}
+
 [data-user-color-scheme="light"] #scroll-top-button {
-  background: rgba(255, 255, 255, 0.9) !important;
-  border: 1px solid rgba(0, 0, 0, 0.15);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28) !important;
+  background: rgba(255, 255, 255, 0.55) !important;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22) !important;
 }
 
 [data-user-color-scheme="light"] #scroll-top-button i {
   color: #111111 !important;
+}
+
+[data-user-color-scheme="dark"] #scroll-top-button {
+  background: rgba(0, 0, 0, 0.55) !important;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.32) !important;
+}
+
+[data-user-color-scheme="dark"] #scroll-top-button i {
+  color: #e2e6ec !important;
 }
